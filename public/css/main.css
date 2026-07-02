@@ -1,0 +1,152 @@
+@import url("./categorie.css");
+
+:root {
+  --color-primary: hsl(60, 16%, 75%);
+  --color-secondary: hsl(155, 43%, 61%);
+  --color-secondary-light: hsla(155, 43%, 61%, 0.726);
+  --color-tertiary: hsl(0, 0%, 0%);
+  --color-furt: hsl(32.73deg 67.35% 71.18%);
+}
+* {
+  font-family: "Oswald", sans-serif;
+}
+body {
+  background-color: var(--color-primary);
+  color: var(--color-tertiary);
+  font-family: "Roboto", sans-serif;
+}
+/* ------------------------HEADER-------------------------- */
+header {
+  width: 100%;
+  border-bottom: 1px solid var(--color-secondary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.8rem 3rem;
+  font-size: 3rem;
+  color: var(--color-tertiary);
+  text-decoration: none;
+  & svg {
+    width: 3rem;
+    height: 4rem;
+    & path {
+      fill: var(--color-tertiary);
+    }
+  }
+}
+.login-btn {
+  margin-right: 4rem;
+  padding: 0.3rem 0.7rem;
+  background-color: var(--color-secondary);
+  border-radius: 0.5rem;
+  text-decoration: none;
+}
+/* ------------------------HEADER-------------------------- */
+
+/* ------------------------MAIN-------------------------- */
+.main-content {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: row-reverse;
+}
+
+.btns {
+  display: flex;
+  & button {
+    background-color: transparent;
+    &:hover {
+      background-color: var(--color-secondary-light);
+    }
+  }
+}
+.add-btn {
+  background-color: var(--color-secondary);
+  border: none;
+}
+.content {
+  width: 80%;
+  padding: 1rem 3.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+
+  & h1,
+  h2 {
+    margin: 2rem 0rem;
+    font-size: 2rem;
+    font-weight: 300;
+  }
+  & form {
+    display: flex;
+    width: 100%;
+    margin-bottom: 1rem;
+    & label {
+      width: 100%;
+      & input {
+        border: none;
+        padding: 0.5rem;
+        width: 100%;
+        &:focus {
+          outline-color: var(--color-secondary);
+        }
+        & select {
+          border: none;
+          padding: 0.5rem;
+          width: 100%;
+        }
+      }
+    }
+  }
+  & .todo,
+  .valid-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    list-style: none;
+    padding: 0;
+    width: 100%;
+    & li {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      & span {
+        margin: auto;
+        background: none;
+        color: var(--color-tertiary);
+        padding: 0.5rem 1rem;
+      }
+      & button {
+        border: none;
+        width: 2.5rem;
+        height: 2.5rem;
+        & svg {
+          margin: auto;
+        }
+      }
+    }
+  }
+}
+/* ------------------------MAIN-------------------------- */
+.toast {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  background-color: var(--color-secondary);
+  color: var(--color-tertiary);
+  padding: 1rem;
+  border-radius: 0.5rem;
+  z-index: 9;
+  animation: toast-in-out ease-in-out 0.5s forwards;
+}
+
+/* ------------------------FOOTER-------------------------- */
+footer {
+  text-align: center;
+}

@@ -1,0 +1,34 @@
+<main class="main-content">
+    <div class="content">
+        <section>
+            <h1>Druk druk, zoveel taken!</h1>
+            <form id="add-task">
+                <label>
+                    <input type="text" name="name" placeholder="Wat moet er gebeuren?" required>
+                </label>
+                <select name="category_id" required>
+                    <% categories.forEach(categorie=> { %>
+                        <option value="<%- categorie.id %>"><%- categorie.title %></option>
+                        <% }); %>
+                </select>
+                <button type="submit" class="add-btn">➕</button>
+            </form>
+        </section>
+        <ul id='todo-tasks' class="todo">
+        </ul>
+        <section class="valid">
+            <h2>Dit heb je al gedaan!</h2>
+            <ul id='valid-tasks' class="valid-list">
+            </ul>
+        </section>
+        <div id="edit-task-form"></div>
+    </div>
+    <aside class="categorie">
+        <h2>Categorieën</h2>
+        <ul class="categorie--btn" id="categorie-list">
+        </ul>
+        <button id="make-new-categorie" class="make-new-categorie">Nieuwe Categorie</button>
+        <div id="confirmation-popup"></div>
+    </aside>
+    <div id="toast"></div>
+</main>

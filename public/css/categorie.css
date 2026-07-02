@@ -1,0 +1,150 @@
+/* ------------------------Catergorie------------------------- */
+.categorie {
+  width: 20%;
+  min-width: 12.5rem;
+  border-right: 1px solid var(--color-secondary);
+  height: 100vh;
+  padding-top: 1rem;
+  & h2 {
+    margin: 2rem;
+    font-size: 2rem;
+    font-weight: 300;
+  }
+  & .categorie--btn {
+    list-style: none;
+    padding-left: 0;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+  }
+  & .make-new-categorie {
+    margin-top: 1rem;
+    background: none;
+    width: 100%;
+    border: none;
+    color: var(--color-tertiary);
+    border-top: 2px solid var(--color-tertiary);
+    text-align: start;
+    padding: 1.5rem 2rem;
+  }
+}
+.categorie-items {
+  width: 100%;
+  display: flex;
+  & .remove-categorie {
+    background-color: var(--color-secondary-light);
+    border: none;
+    &:hover {
+      background-color: hsl(32.73deg 67.35% 71.18%);
+    }
+  }
+}
+.categorie-item {
+  border: none;
+  width: 100%;
+  text-align: start;
+  padding: 0.7rem 2rem;
+  background-color: transparent;
+  color: var(--color-tertiary);
+  text-decoration: none;
+}
+.active-btn {
+  background-color: var(--color-furt);
+  color: var(--color-tertiary);
+  width: 100%;
+  position: relative;
+  &::before {
+    content: "";
+    height: 100%;
+    width: 0.3rem;
+    background-color: var(--color-secondary);
+    position: absolute;
+    left: 0;
+    bottom: 0;
+  }
+}
+.form--background {
+  z-index: 10;
+  background-color: rgba(0, 0, 0, 0.5);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.form-categorie {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  position: fixed;
+  background-color: white;
+  border-radius: 2rem;
+  border: 2px solid var(--color-secondary);
+  padding: 3rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  & label {
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+    & input {
+      background-color: var(--color-furt);
+      padding: 0.5rem;
+      border: none;
+      border: none;
+      color: black;
+      &:focus {
+        outline-color: var(--color-secondary);
+      }
+    }
+  }
+}
+.close-btn {
+  background: none;
+  border: none;
+
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}
+.form--flex {
+  display: flex;
+  gap: 1rem;
+}
+.confirm-delete {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  background-color: white;
+  border-radius: 2rem;
+  border: 2px solid var(--color-secondary);
+  padding: 2rem 3rem;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  & button {
+    margin: 0.625rem;
+    padding: 0.625rem 1.25rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 0.25rem;
+  }
+}
+
+.yes-btn {
+  background-color: #4caf50;
+  color: white;
+}
+
+.no-btn {
+  background-color: #f44336;
+  color: white;
+}
+.categorie-items:first-child .remove-categorie {
+  display: none;
+}

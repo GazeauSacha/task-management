@@ -1,0 +1,16 @@
+# General
+.cache
+
+# OS specific
+.DS_Store
+
+# Node
+node_modules/
+
+# Comment this out to exclude .env
+.env
+
+# Database
+knex_demo.sqlite3
+knex-demo.sqlite3
+database.sqlite3
